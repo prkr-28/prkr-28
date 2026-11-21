@@ -1,6 +1,6 @@
 <h1 align="center">  
-Hi, I'm Priyanshu Kumar!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"></h1>
+<!-- Hi, I'm Priyanshu Kumar!
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"></h1> -->
 
 
 ## I'm a Full Stack <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛 /> and An Explorer!
