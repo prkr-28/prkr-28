@@ -13,7 +13,7 @@
 - ⚡ Fun fact: I love traversing! ❣
 - 🎵 Love metal, rock, jazz and blues. 🎵
 - 🌱 Currently Learning Advanced Backend Concepts and Architectures🤸‍♂️
-- 🌟 Main languages: C/C++, Java.👨‍💻
+- 🌟 Main languages: Python, Java.👨‍💻
 - 🚩 Interested in Backend engineering, System Design, and Distributed Systems.🏴‍☠️ 
 - 💖 In a complicated relationship with Data Structures!📺
 
